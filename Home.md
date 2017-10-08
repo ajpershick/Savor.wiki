@@ -236,7 +236,7 @@ Log in to heroku and checkout the settings for each (276-Project-prod, 276-Proje
 
 Then type `git remote add heroku-prod GIT_LINK_HERE` (heroku-prod or heroku-staging depending) (add both)
 
-NOW: you can look at logs and things. I.e.: `heroku logs --app viral-staging` will get you logs for our staging branch.
+NOW: you can look at logs and things. I.e.: `heroku logs --app 276-Project-staging` will get you logs for our staging branch.
 
 # NICE
 take a look at "http://localhost:3000" 
