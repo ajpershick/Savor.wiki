@@ -61,18 +61,7 @@ gem install bundler
 git config --global color.ui true
 git config --global user.name "GITHUB USERNAME"
 git config --global user.email "THE_EMAIL_USED@GITHUB.com"
-ssh-keygen -t rsa -b 4096 -C "THE_EMAIL_USED@GITHUB.com"
 ```
-
-The next step is to take the newly generated SSH key and add it to your Github account. You want to copy and paste the output of the following command and [paste it here](https://github.com/settings/keys).
-
-Check if it worked:
-
-```
-ssh -T git@github.com
-Hi GITHUB USERNAME! You've successfully authenticated, but GitHub does not provide shell access.
-```
-
 ### Install RAILS :)
 
 First need to install nodejs from the official repo
@@ -221,6 +210,11 @@ Hooray~ It works!
 
   Boom, now you can launch the server with watching through Rubymine (and deubug it !!!!)
 
+### Get origin up and running
+
+```
+git remote add origin GIT_LINK_HERE (use the HTTPS link found when you cloned the project)
+```
 ## HOW TO ADD HEROKU DOE
 
 Add heroku (ctrl+shift+t for new tab):
