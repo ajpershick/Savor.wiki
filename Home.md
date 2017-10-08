@@ -51,8 +51,6 @@ rbenv global 2.4.0
 ### Check to see if you have the right ruby version
     ruby -v
 
-
-```
 ### Install Bundler 
 ```
 gem install bundler
