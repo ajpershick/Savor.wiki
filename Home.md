@@ -71,7 +71,7 @@ sudo apt-get install -y nodejs
 ```
 
 And now ~drumroll~... RAILS:
-`gem install rails -v 5.0.1`
+`gem install rails -v 5.1.4`
 
 
 Fix up ol` rbenv:
@@ -81,7 +81,7 @@ rbenv rehash
 Make sure it worked:
 ```
 rails -v
-# Rails 5.0.1
+# Rails 5.1.4
 ```
 
 ### Setup psql (NOTE, do not copy the `postgres=#` part)
