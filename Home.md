@@ -60,8 +60,24 @@ gem install bundler
 ```
 git config --global color.ui true
 git config --global user.name "GITHUB USERNAME"
-git config --global user.email "THE_EMAIL_USED@GITHUB.com"
+git config --global user.email "THE_EMAIL_USED"
+ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
 ```
+Press ok a few times to generate the key
+```
+eval "$(ssh-agent -s)"
+ssh-add ~/.ssh/id_rsa
+```
+The next step is to take the newly generated SSH key and add it to your Github account. You want to copy and paste the output of the following command and [paste it here](https://github.com/settings/keys).
+
+Check if it worked:
+
+```
+ssh -T git@github.com
+Hi GITHUB USERNAME! You've successfully authenticated, but GitHub does not provide shell access.
+```
+
+
 ### Install RAILS :)
 
 First need to install nodejs from the official repo
@@ -152,10 +168,21 @@ Migrate it: `rake db:migrate`
 
 ### Install RubyMine using a student license.
 
+Download from: https://www.jetbrains.com/ruby/download/#section=linux
+
+sudo mkdir -p /opt/RubyMine
+
+sudo tar -zxvf RubyMine-<whatever version>.tar.gz --strip-components 1 -C /opt/RubyMine
+
+sudo chown -R root:root /opt/RubyMine
+
+sudo /opt/RubyMine/bin/rubymine.sh
 
 Go into RubyMine and set it up to your liking (monokai fonts etc.)
 
 Hopefully you have git installed and have cloned our project and opened it in RubyMine.
+
+Head to tools --> create desktop entry (so you that you can set a shortcut for it)
 
 Go into the database tab on the right side and click the '+' icon.
 
