@@ -146,12 +146,6 @@ bundle
 * `touch config/secret_key.txt`
 * `echo $(rake secret) > config/secret_key.txt`
 
-### Now:
-
-Create the database: `rake db:create`
-
-Migrate it: `rake db:migrate`
-
 ### Fill in the database.yml:
 
 ` touch config/database.yml` 
@@ -186,6 +180,13 @@ test: &test
 cucumber:
   <<: *test
 ```
+
+### Now:
+
+Create the database: `rake db:create`
+
+Migrate it: `rake db:migrate`
+
 
 ### bundle
 `bundle`
