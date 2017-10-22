@@ -107,41 +107,6 @@ postgres=# ALTER USER postgres WITH PASSWORD 'newpassword';
 postgres=# \q
 ```
 
-### Fill in the database.yml:
-
-` touch config/database.yml` 
-
-THEN fill out that file: 
-
-```
-development:
-  adapter: postgresql
-  encoding: utf-8
-  username: postgres
-  password: newpassword
-  database: 276_development
-  pool: 5
-  host: localhost
-  port: 5432
-  schema_search_path: "public"
-
-test: &test
-  adapter: postgresql
-  username: postgres
-  password: newpassword
-  encoding: utf-8
-  database: 276_test
-  pool: 5
-  host: localhost
-  port: 5432
-  schema_search_path: "public"
-#  Opt-in for use with vagrant
-#  user: 'postgres'
-#  password: 'password'
-cucumber:
-  <<: *test
-```
-
 ### Install capybara dependencies
 ```
 sudo apt-get install qt5-default libqt5webkit5-dev gstreamer1.0-plugins-base gstreamer1.0-tools gstreamer1.0-x
@@ -192,6 +157,41 @@ Fill in with: `host = localhost, database=276_development, user=postgres, passwo
 
 At the bottom of the page, it will say "download missing drivers" or something similar.
 Click that then Test Connection.
+
+### Fill in the database.yml:
+
+` touch config/database.yml` 
+
+THEN fill out that file: 
+
+```
+development:
+  adapter: postgresql
+  encoding: utf-8
+  username: postgres
+  password: newpassword
+  database: 276_development
+  pool: 5
+  host: localhost
+  port: 5432
+  schema_search_path: "public"
+
+test: &test
+  adapter: postgresql
+  username: postgres
+  password: newpassword
+  encoding: utf-8
+  database: 276_test
+  pool: 5
+  host: localhost
+  port: 5432
+  schema_search_path: "public"
+#  Opt-in for use with vagrant
+#  user: 'postgres'
+#  password: 'password'
+cucumber:
+  <<: *test
+```
 
 ### bundle
 `bundle`
