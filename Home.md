@@ -103,7 +103,8 @@ rails -v
 ```
 sudo apt-get install postgresql
 sudo -u postgres psql
-postgres=# CREATE USER postgres WITH PASSWORD 'newpassword';
+postgres=# ALTER USER postgres WITH PASSWORD 'newpassword';
+postgres=# \q
 ```
 
 ### Fill in the database.yml:
