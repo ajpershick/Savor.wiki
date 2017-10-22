@@ -121,6 +121,7 @@ sudo apt-get install cmake
 
 Download from: https://www.jetbrains.com/ruby/download/#section=linux
 
+```
 sudo mkdir -p /opt/RubyMine
 
 sudo tar -zxvf RubyMine-<whatever version>.tar.gz --strip-components 1 -C /opt/RubyMine
@@ -128,6 +129,7 @@ sudo tar -zxvf RubyMine-<whatever version>.tar.gz --strip-components 1 -C /opt/R
 sudo chown -R root:root /opt/RubyMine
 
 sudo /opt/RubyMine/bin/rubymine.sh
+```
 
 Go into RubyMine and set it up to your liking (monokai fonts etc.)
 
