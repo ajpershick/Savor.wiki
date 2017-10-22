@@ -214,30 +214,11 @@ sudo npm install -g babel
 sudo npm install -g babel-polyfill
 sudo npm install -g babel-preset-es2015 babel-preset-stage-2
 ```
- 
-### Try it out:
-
-`foreman start -f Procfile.dev` 
-
-Hooray~ It works!
-
-
-### Add foreman to rubymine:
-* In the top toolbar Run -> Edit configurations
-* Click the + in the top left of the window that opens
-* Type "gem" to filter and click "Gem command"
-* fill in: 
-  * Name: Foreman_DEV
-  * Gem name: foreman
-  * Executable name: foreman
-  * Arguements: start -f Procfile.dev
-
-  Boom, now you can launch the server with watching through Rubymine (and deubug it !!!!)
 
 ### Get origin up and running
 
 ```
-git remote add origin GIT_LINK_HERE (use the HTTPS link found when you cloned the project)
+git remote add origin GIT_LINK_HERE 
 ```
 ## HOW TO ADD HEROKU DOE
 
