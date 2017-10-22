@@ -1,6 +1,6 @@
 # Dev Workflow:
 
-### Quick note, if you change the database in any way (migrations etc, IT MUST BE REVIEWED *BEFORE* YOU PUSH YOUR BRANCH OR MERGE TO STAGINg OR ANYWHERE).
+### Quick note, if you change the database in any way (migrations etc, IT MUST BE REVIEWED *BEFORE* YOU PUSH YOUR BRANCH OR MERGE TO STAGING OR ANYWHERE).
 
 
 * You will first START a ticket on pivotal tracker.
