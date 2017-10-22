@@ -117,21 +117,6 @@ sudo apt-get install qt5-default libqt5webkit5-dev gstreamer1.0-plugins-base gst
 sudo apt-get install cmake
 ```
 
-### bundle
-```
-bundle
-```
-
-### Make a secret key!
-* `touch config/secret_key.txt`
-* `echo $(rake secret) > config/secret_key.txt`
-
-### Now:
-
-Create the database: `rake db:create`
-
-Migrate it: `rake db:migrate`
-
 ### Install RubyMine using a student license.
 
 Download from: https://www.jetbrains.com/ruby/download/#section=linux
@@ -150,13 +135,20 @@ Hopefully you have git installed and have cloned our project and opened it in Ru
 
 Head to tools --> create desktop entry (so you that you can set a shortcut for it)
 
-Go into the database tab on the right side and click the '+' icon.
+### bundle
+```
+bundle
+```
 
-Click `data-source->postgresql`
-Fill in with: `host = localhost, database=276_development, user=postgres, password=newpassword`
+### Make a secret key!
+* `touch config/secret_key.txt`
+* `echo $(rake secret) > config/secret_key.txt`
 
-At the bottom of the page, it will say "download missing drivers" or something similar.
-Click that then Test Connection.
+### Now:
+
+Create the database: `rake db:create`
+
+Migrate it: `rake db:migrate`
 
 ### Fill in the database.yml:
 
@@ -195,6 +187,7 @@ cucumber:
 
 ### bundle
 `bundle`
+
 
 ### Install Yarn
 ```
