@@ -74,7 +74,7 @@ Check if it worked:
 
 ```
 ssh -T git@github.com
-Hi GITHUB USERNAME! You've successfully authenticated, but GitHub does not provide shell access.
+# Hi GITHUB USERNAME! You've successfully authenticated, but GitHub does not provide shell access.
 ```
 
 
@@ -87,8 +87,7 @@ sudo apt-get install -y nodejs
 ```
 
 And now ~drumroll~... RAILS:
-`gem install rails -v 5.1.4`
-
+`gem install rails`
 
 Fix up ol` rbenv:
 ```
