@@ -101,6 +101,7 @@ rails -v
 
 ### Setup psql (NOTE, do not copy the `postgres=#` part)
 ```
+sudo apt-get install postgresql
 sudo -u postgres psql
 postgres=# CREATE USER postgres WITH PASSWORD 'newpassword';
 ```
